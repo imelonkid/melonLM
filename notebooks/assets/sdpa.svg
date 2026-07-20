@@ -1,0 +1,25 @@
+<svg viewBox="0 0 430 470" xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:430px;height:auto">
+<defs><marker id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#555"/></marker></defs>
+<g font-family="sans-serif" font-size="12" fill="#123" text-anchor="middle">
+<rect x="150" y="10" width="130" height="34" rx="7" fill="#eef3fb" stroke="#1f77b4" stroke-width="1.4"/><text x="215" y="32">输入 X (B,T,C)</text>
+<rect x="30" y="80" width="90" height="34" rx="7" fill="#fff" stroke="#1f77b4"/><text x="75" y="102">Q = X·Wq</text>
+<rect x="170" y="80" width="90" height="34" rx="7" fill="#fff" stroke="#1f77b4"/><text x="215" y="102">K = X·Wk</text>
+<rect x="310" y="80" width="90" height="34" rx="7" fill="#fff" stroke="#1f77b4"/><text x="355" y="102">V = X·Wv</text>
+<line x1="180" y1="44" x2="90" y2="78" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<line x1="215" y1="44" x2="215" y2="78" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<line x1="250" y1="44" x2="345" y2="78" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<rect x="90" y="150" width="150" height="34" rx="7" fill="#e9f6ec" stroke="#2ca02c"/><text x="165" y="172">Q·Kᵀ 点积相似度</text>
+<line x1="75" y1="114" x2="140" y2="148" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<line x1="215" y1="114" x2="190" y2="148" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<rect x="90" y="205" width="150" height="32" rx="7" fill="#e9f6ec" stroke="#2ca02c"/><text x="165" y="226">÷ √dₖ 缩放</text>
+<line x1="165" y1="184" x2="165" y2="203" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<rect x="90" y="258" width="150" height="32" rx="7" fill="#fdf0e6" stroke="#e07b1a"/><text x="165" y="279">因果掩码 Mask</text>
+<line x1="165" y1="237" x2="165" y2="256" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<rect x="90" y="311" width="150" height="32" rx="7" fill="#fdf0e6" stroke="#e07b1a"/><text x="165" y="332">Softmax（每行和=1）</text>
+<line x1="165" y1="290" x2="165" y2="309" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<rect x="90" y="364" width="150" height="34" rx="7" fill="#e9f6ec" stroke="#2ca02c"/><text x="165" y="386">× V 加权求和</text>
+<line x1="165" y1="343" x2="165" y2="362" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<path d="M355,114 L355,381 L242,381" fill="none" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+<rect x="110" y="424" width="110" height="34" rx="7" fill="#f3eefb" stroke="#7b4fa8"/><text x="165" y="446">输出 (B,T,C)</text>
+<line x1="165" y1="398" x2="165" y2="422" stroke="#555" stroke-width="1.3" marker-end="url(#ar2)"/>
+</g></svg>
